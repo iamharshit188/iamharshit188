@@ -1,4 +1,4 @@
-### Hi Welcome to my github, i'm Harshit
+### Hi Welcome to my github, i'm Harshit </br>    
 Won multiple Hackathons across IIT and top tier colleges!
 **Pythagorean Identities:**
 - sin²θ + cos²θ = 1
